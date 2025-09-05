@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Classic Burger",
+    "description": "A juicy beef patty with lettuce, tomato, onion, cheese, and our special sauce on a toasted bun."
+  },
+  {
+    "name": "Veggie Burger",
+    "description": "A delicious patty made from fresh vegetables, topped with lettuce, tomato, and vegan mayo."
+  },
+  {
+    "name": "Chicken Burger",
+    "description": "Grilled chicken breast, lettuce, tomato, and spicy mayo on a sesame bun."
+  },
+  {
+    "name": "Cheese Burst Burger",
+    "description": "Double cheese, crispy patty, and tangy sauce for cheese lovers."
+  },
+  {
+    "name": "Paneer Tikka Burger",
+    "description": "Spicy paneer tikka, onions, and mint chutney in a soft bun."
+  }
+]

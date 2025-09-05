@@ -1,0 +1,26 @@
+{
+  "name": "mba_burger_wala_backend",
+  "version": "1.0.0",
+  "description": "learning",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "prod": "SET NODE_ENV=production & node server.js",
+    "dev": "SET NODE_ENV=development & nodemon run server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "mongodb": "^6.18.0",
+    "mongoose": "^8.18.0",
+    "nodemon": "^3.1.10",
+    "passport": "^0.7.0",
+    "passport-google-oauth20": "^2.0.0",
+    "razorpay": "^2.9.6"
+  }
+}
